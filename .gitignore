@@ -1,0 +1,12 @@
+# Build artifacts
+*.o
+*.obj
+*.hex
+*.elf
+*.map
+
+# macOS
+.DS_Store
+
+# Course material (instructor's spec sheet)
+EE308_PROJECT_2026.pdf
